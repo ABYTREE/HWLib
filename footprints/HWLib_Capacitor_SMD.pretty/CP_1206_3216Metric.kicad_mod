@@ -4,11 +4,11 @@
 	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "R.261210.00")
-	(tags "capacitor tantalum")
+	(tags "CP")
 	(property "Reference" "REF**"
 		(at 0 -1.8 0)
 		(layer "F.SilkS")
-		(uuid "164086ce-ab23-47a0-9bb4-52785cc9ed90")
+		(uuid "9dedd7c2-2047-4af4-ac4a-9c4b4739f0cf")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -20,7 +20,7 @@
 		(at 0 1.75 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "713f8a23-1c18-4e71-b930-cff26ecb059a")
+		(uuid "f053b137-50ba-4486-912b-6e725d2140fa")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -32,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b6353640-ece5-48ef-a3f0-08893e09f96d")
+		(uuid "845502bb-398b-4604-b5ed-b5441b2a0460")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -44,7 +44,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "47285f92-fc64-4c50-9a65-7f8f53c67901")
+		(uuid "a4aff842-2075-438d-967f-dab3907106e7")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -55,7 +55,7 @@
 	(property "Revision" "R.261210.00"
 		(at 0 3.5 0)
 		(layer "F.Fab")
-		(uuid "d9e9e3c7-4188-4f61-b429-496aa0a0075c")
+		(uuid "94803c65-ac7f-4b69-afd2-f577afe33919")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -73,7 +73,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "e0ae4985-90fa-4889-abb0-09e61046cb60")
+		(uuid "d9796790-a85c-49b8-8021-7511f9f23b10")
 	)
 	(fp_line
 		(start -2.3 1)
@@ -83,7 +83,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "371631d5-6ba6-4d6c-8ced-78fa9f19f2b0")
+		(uuid "c3d0016b-5999-4ec3-ae6f-edd02ff3c101")
 	)
 	(fp_line
 		(start 1.6 -1)
@@ -93,7 +93,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "9d849ab0-06e7-4494-85ee-43a266a393d9")
+		(uuid "3848f942-1a11-4907-a209-f6d5d6ed5501")
 	)
 	(fp_rect
 		(start -2.3 -1)
@@ -104,7 +104,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "a6522d41-5007-40cf-916f-1ba833328611")
+		(uuid "4dcdd1b4-35de-480d-be4e-6d8325762a26")
 	)
 	(fp_line
 		(start -1.6 -0.4)
@@ -114,7 +114,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "7beabd63-dcd9-4ee3-b272-8469a571d83e")
+		(uuid "4559cac0-b71b-431f-b024-3647a18c0c0a")
 	)
 	(fp_line
 		(start -1.6 0.8)
@@ -124,7 +124,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "b3d96d7d-8c6d-4a8e-a261-5bbaefca4c03")
+		(uuid "a2c4d158-299d-4835-91f9-a5c3e411cd37")
 	)
 	(fp_line
 		(start -1.2 -0.8)
@@ -134,7 +134,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "739aa692-d3de-4399-974b-5ef5797ecb36")
+		(uuid "cbed536a-988d-4d99-92d0-590041a5d794")
 	)
 	(fp_line
 		(start 1.6 -0.8)
@@ -144,7 +144,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "780527da-f87e-41da-98aa-2bc8ed7c47ea")
+		(uuid "c3c44d9e-73da-44b9-bb93-223432fbb635")
 	)
 	(fp_line
 		(start 1.6 0.8)
@@ -154,12 +154,12 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "65b4e554-9eb5-44d4-888f-ea6fd7e00d1d")
+		(uuid "9c2b8411-61bd-426f-a544-ba4adb2ffadb")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2 0)
 		(layer "F.Fab")
-		(uuid "42ed9018-47df-4853-ba58-c700bfba7441")
+		(uuid "67bcaebc-daff-4516-9b53-6dffb91090b6")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -172,13 +172,13 @@
 		(at -1.4 0)
 		(size 1.2 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "a9deb719-3dfa-4084-9e0a-a4416576df79")
+		(uuid "b93e1212-dc0b-4721-8c46-bd2d8b490c0b")
 	)
 	(pad "2" smd rect
 		(at 1.4 0)
 		(size 1.2 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "6808bbe6-59b6-4f01-a195-0e6fe1ddb83b")
+		(uuid "802f9fbc-7b11-4968-b988-d19a2387c81c")
 	)
 	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-12_Kemet-S.step"

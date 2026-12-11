@@ -1,6 +1,6 @@
 # HWLib - KiCad 라이브러리
 
-□ Update : R.261210.01
+□ Update : R.261211.02
 
 ## 폴더 구조
 ```
@@ -94,5 +94,6 @@ HWLib/                      ← 환경변수 HWLIB_DIR 로 등록
 4. `fp-lib-table` 도 같은 방법으로 `%APPDATA%/kicad/<버전>/fp-lib-table` 에 추가합니다.
    (또는 심볼/풋프린트 라이브러리 관리자에서 "기존 라이브러리 추가"로 하나씩 등록)
 
-
-이 라이브러리를 사용하셨다면 출처(HWLib, GitHub 링크)를 남겨주시면 감사하겠습니다.
+## Update
+- 261211.02: 신규 2(USBLC6-2SC6, MMBT2222A)
+- 261210.01: 신규 5(C, C_Polarized, L, R, RK09K113004U)

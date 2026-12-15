@@ -33,7 +33,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "HWLib_Package_TO_SOT_SMD:SOT-23-6L"
 			(at 0 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)

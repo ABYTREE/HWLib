@@ -1,6 +1,6 @@
 # HWLib - KiCad 라이브러리
 
-□ Update : R.261215.03
+□ Update : R.261218.04
 
 ## 폴더 구조
 ```
@@ -98,3 +98,7 @@ HWLib/                      ← 환경변수 HWLIB_DIR 로 등록
 - 261215.03: 신규 2(LED, FT232RNL)
 - 261211.02: 신규 2(USBLC6-2SC6, MMBT2222A)
 - 261210.01: 신규 5(C, C_Polarized, L, R, RK09K113004U)
+
+## Latest Update
+- 261218.04: symbol 3개, footprint 2개 추가(ESP32-S3-WROOM-1 → `footprints/HWLib_RF_Module.pretty`, STM32F103C8T6 → `footprints/HWLib_Package_QFP.pretty`), (LM1117IMPX-3.3 → `symbols/HWLib_Regulator_Linear.kicad_sym`)
+  3D 모델 추가 (lqfp48_stm.step → `3dmodels/HWLib_Package_QFP.3dshapes`)
